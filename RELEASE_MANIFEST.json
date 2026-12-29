@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "tr_stgcnn_model.pth",
+      "run": "tr_stgcnn",
+      "sha256": "ea4e9754ff4a3121e56d1c92da204837fd6b3e3c324e0e43f3961edeb86684df",
+      "mb": 0.0
+    }
+  ]
+}
